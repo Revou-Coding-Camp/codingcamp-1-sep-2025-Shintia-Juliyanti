@@ -1,0 +1,161 @@
+/* ========== BODY & BACKGROUND ========== */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #de9a62, #e6c20f); /* Gradient */
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+}
+
+/* ========== MAIN CONTAINER ========== */
+.container {
+  background-color: #e69429;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(31, 17, 181, 0.1);
+  width: 100%;
+  max-width: 800px;
+}
+
+/* ========== TITLE ========== */
+h1 {
+  text-align: center;
+  color: #141414;
+  margin-bottom: 20px;
+}
+
+/* ========== FORM STYLING ========== */
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+input[type='text'],
+input[type='date'] {
+  flex: 1;
+  padding: 10px 12px;
+  font-size: 16px;
+  border: 1px solid #e3e3e3;
+  border-radius: 6px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+input[type='text']:focus,
+input[type='date']:focus {
+  border-color: #6c63ff;
+}
+
+button[type='submit'] {
+  padding: 10px 18px;
+  font-size: 22px;
+  background-color: #6c63ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button[type='submit']:hover {
+  background-color: #574fd6;
+}
+
+/* ========== FILTER INPUT ========== */
+#filter {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* ========== TABLE STYLING ========== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* ========== TASK STYLING ========== */
+td {
+  font-size: 16px;
+}
+
+/* ========== BUTTONS (DELETE, DONE) ========== */
+button {
+  padding: 6px 10px;
+  font-size: 14px;
+  border: none;
+  border-radius: 4px;
+  margin-right: 5px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+button:focus {
+  outline: none;
+}
+
+button[onclick*='delete'] {
+  background-color: #e74c3c;
+  color: white;
+}
+
+button[onclick*='delete']:hover {
+  background-color: #c0392b;
+}
+
+button[onclick*='done'] {
+  background-color: #2ecc71;
+  color: white;
+}
+
+button[onclick*='done']:hover {
+  background-color: #27ae60;
+}
+
+/* ========== DELETE ALL BUTTON ========== */
+#delete-all {
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#delete-all:hover {
+  background-color: #e60000;
+}
+h2 {
+  text-align: left;
+  margin-top: 30px;
+  color: #100f10;
+  font-weight: 600;
+}
